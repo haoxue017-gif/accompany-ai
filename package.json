@@ -1,0 +1,19 @@
+{
+  "name": "ai-healing-assistant",
+  "version": "1.0.0",
+  "description": "AI疗愈助手 - 大学生焦虑情绪管理",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:client\" \"npm run dev:server\"",
+    "dev:client": "cd client && npm run dev",
+    "dev:server": "cd server && npm run dev",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start"
+  },
+  "keywords": ["ai", "mental-health", "therapy", "chatbot"],
+  "author": "[您的姓名]",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
