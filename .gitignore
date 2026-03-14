@@ -1,54 +1,31 @@
-# 环境变量
+# Dependencies
+node_modules/
+
+# Environment variables
 .env.local
-.env.production
 .env.development.local
 .env.test.local
+.env.production.local
 
-# 依赖
-node_modules/
-*/node_modules/
-
-# 构建输出
-.next/
-out/
-dist/
+# Build files
 build/
+dist/
 
-# 日志
-*.log
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
 
-# 运行时数据
-pids
-*.pid
-*.seed
-*.pid.lock
-
-# 目录
-.DS_Store
-*.pem
-.vercel
-.render
-.supabase
-
-# 调试
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# 操作系统
-Thumbs.db
-
-# 临时文件
-tmp/
-temp/
-
-# 测试覆盖率
-coverage/
-
-# TypeScript
-*.tsbuildinfo
-next-env.d.ts
+# Temporary files
+*.tmp
+*.temp
